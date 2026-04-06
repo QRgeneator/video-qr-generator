@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Video QR Generator</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Modern Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+  <!-- QR Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>🎥 Video → QR Generator</h1>
+  <p>Upload video and get instant QR code</p>
+
+  <!-- Upload -->
+  <input type="file" id="videoInput" accept="video/*">
+
+  <button onclick="uploadVideo()">Generate QR</button>
+
+  <!-- Loader -->
+  <div id="loader"></div>
+
+  <!-- QR -->
+  <div id="qrBox"></div>
+
+  <!-- Download -->
+  <button id="downloadBtn" style="display:none;">Download QR</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
